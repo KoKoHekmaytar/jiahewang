@@ -106,11 +106,26 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/jiahewang/news/announcement_7/";
+            },},{id: "news-passed-my-comprehensive-exam-now-a-phd-candidate",
+          title: 'Passed my Comprehensive Exam — now a PhD Candidate',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/jiahewang/news/announcement_8/";
             },},{id: "projects-data-driven-modeling-and-control-of-soft-robotic-systems",
           title: 'Data-Driven Modeling and Control of Soft Robotic Systems',
           description: "2025: PDE+KOT+MPC+PIKO",
           section: "Projects",handler: () => {
               window.location.href = "/jiahewang/projects/1_project/";
+            },},{id: "projects-real-time-shape-control-of-multi-segment-soft-robotic-arms",
+          title: 'Real-Time Shape Control of Multi-Segment Soft Robotic Arms',
+          description: "2026: real-time 3D full-body shape control",
+          section: "Projects",handler: () => {
+              window.location.href = "/jiahewang/projects/2_project/";
+            },},{id: "projects-controlling-continuum-robot-shape-in-enclosed-space-with-embedded-sensing",
+          title: 'Controlling Continuum Robot Shape in Enclosed Space with Embedded Sensing',
+          description: "2026: embedded sensing for enclosed-space shape control",
+          section: "Projects",handler: () => {
+              window.location.href = "/jiahewang/projects/3_project/";
             },},{id: "teachings-mechanisms-amp-mechanical-design",
           title: 'Mechanisms &amp;amp; Mechanical Design',
           description: "Mentored student teams in quadruped leg mechanism design projects: From design to real prototype. [Article (WeChat)](https://mp.weixin.qq.com/s/i9UWTUfXf3zOfN1qTnEEnQ)",
