@@ -3,7 +3,7 @@ layout: page
 title: Real-Time Shape Control of Multi-Segment Soft Robotic Arms
 description: "2026: real-time 3D full-body shape control"
 img: assets/img/publication_preview/shape_control_2026.png
-importance: 1
+importance: 2
 category: research
 ---
 

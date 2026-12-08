@@ -3,7 +3,7 @@ layout: page
 title: Controlling Continuum Robot Shape in Enclosed Space with Embedded Sensing
 description: "2026: embedded sensing for enclosed-space shape control"
 img: assets/img/publication_preview/enclosed_shape_sensing_2026.png
-importance: 3
+importance: 1
 category: research
 ---
 
