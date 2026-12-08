@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/jiahewang/projects/";
           },
+        },{id: "nav-openings",
+          title: "Openings",
+          description: "Undergraduate research openings in continuum robotics and data-driven control.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/jiahewang/openings/";
+          },
         },{id: "nav-teaching",
           title: "Teaching",
           description: "Teaching assistant experience and student mentorship.",
