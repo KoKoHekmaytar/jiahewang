@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: "PhD Student in the <a href='https://sunrobotics.lab.asu.edu/'>Robotic Actuators & Dynamics Lab</a>, Arizona State University. Office: ERC 433"
+subtitle: "PhD Candidate in the <a href='https://sunrobotics.lab.asu.edu/'>Robotic Actuators & Dynamics Lab</a>, Arizona State University. Office: ERC 433"
 
 profile:
   align: right
@@ -29,8 +29,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-
 My research focuses on **data-driven modeling and control of robotic systems**, with particular interest in:
+
 - Soft robotics and compliant actuation
 - Koopman-based modeling and Model Predictive Control (MPC)
 - Embedded systems and multi-motor control
@@ -39,6 +39,7 @@ My research focuses on **data-driven modeling and control of robotic systems**, 
 I work on bridging **theoretical modeling and real-world robotic implementation**, developing systems that integrate sensing, actuation, and control for complex robotic platforms.
 
 My recent work includes:
+
 - ROS2-based multi-motor control systems with real-time feedback
 - Camera-based tracking and data collection pipelines
 - Koopman operator learning for soft robot dynamics
@@ -48,10 +49,7 @@ I am particularly interested in building **scalable and robust robotic systems**
 
 ---
 
-📌 Feel free to explore my publications, projects, and blogs, or reach out for collaboration.
-
-
-
+📌 Feel free to explore my publications, projects, and blogs, or reach out for collaboration. Looking for undergraduate researchers? See [Openings]({{ '/openings/' | relative_url }}).
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
