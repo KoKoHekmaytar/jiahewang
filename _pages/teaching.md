@@ -16,7 +16,7 @@ student_mentors:
   - name: Luka Lin
     linkedin:
     website:
-    portrait:
+    portrait: assets/img/mentors/luka_lin.png
     project_image:
     project: 2-Segment Joystick-Controlled Robot Demo Box
     description: An interactive robot demonstration box designed for K–12 outreach.
